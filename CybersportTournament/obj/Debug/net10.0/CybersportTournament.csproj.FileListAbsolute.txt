@@ -1,0 +1,14 @@
+D:\C#Projects\CybersportTournament\CybersportTournament\bin\Debug\net10.0\CybersportTournament.exe
+D:\C#Projects\CybersportTournament\CybersportTournament\bin\Debug\net10.0\CybersportTournament.deps.json
+D:\C#Projects\CybersportTournament\CybersportTournament\bin\Debug\net10.0\CybersportTournament.runtimeconfig.json
+D:\C#Projects\CybersportTournament\CybersportTournament\bin\Debug\net10.0\CybersportTournament.dll
+D:\C#Projects\CybersportTournament\CybersportTournament\bin\Debug\net10.0\CybersportTournament.pdb
+D:\C#Projects\CybersportTournament\CybersportTournament\obj\Debug\net10.0\CybersportTournament.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#Projects\CybersportTournament\CybersportTournament\obj\Debug\net10.0\CybersportTournament.AssemblyInfoInputs.cache
+D:\C#Projects\CybersportTournament\CybersportTournament\obj\Debug\net10.0\CybersportTournament.AssemblyInfo.cs
+D:\C#Projects\CybersportTournament\CybersportTournament\obj\Debug\net10.0\CybersportTournament.csproj.CoreCompileInputs.cache
+D:\C#Projects\CybersportTournament\CybersportTournament\obj\Debug\net10.0\CybersportTournament.dll
+D:\C#Projects\CybersportTournament\CybersportTournament\obj\Debug\net10.0\refint\CybersportTournament.dll
+D:\C#Projects\CybersportTournament\CybersportTournament\obj\Debug\net10.0\CybersportTournament.pdb
+D:\C#Projects\CybersportTournament\CybersportTournament\obj\Debug\net10.0\CybersportTournament.genruntimeconfig.cache
+D:\C#Projects\CybersportTournament\CybersportTournament\obj\Debug\net10.0\ref\CybersportTournament.dll
